@@ -9,6 +9,3 @@ input.onSound(DetectedSound.Loud, function () {
 })
 let isLight = 0
 isLight = 0
-basic.forever(function () {
-	
-})
